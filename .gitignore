@@ -1,0 +1,9 @@
+*.bin
+*.img
+*.qcow2
+*.vmdk
+*.ova
+*.vdi
+*.iso
+*.pcap
+project-files/
